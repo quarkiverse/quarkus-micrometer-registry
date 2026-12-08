@@ -13,7 +13,7 @@
     <description>Send metrics to Google Cloud Operations using Stackdriver - Parent</description>
     <url>https://github.com/quarkiverse/quarkus-micrometer-registry</url>
     <properties>
-        <quarkus-google-cloud-services-bom.version>2.25.1</quarkus-google-cloud-services-bom.version>
+        <quarkus-google-cloud-services-bom.version>3.0.0</quarkus-google-cloud-services-bom.version>
     </properties>
 
     <packaging>pom</packaging>
